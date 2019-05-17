@@ -8,5 +8,6 @@
   * 支付结果
   * 在线退款
 * 规格说明
+  * [发起在线支付](https://github.com/TheBund1st/tiantong/wiki/%E5%8F%91%E8%B5%B7%E5%9C%A8%E7%BA%BF%E6%94%AF%E4%BB%98)
 * 定制指南
 * 使用样例
