@@ -1,4 +1,4 @@
-* 什么是天潼
+* [什么是天潼](https://github.com/TheBund1st/tiantong/wiki/%E4%BB%80%E4%B9%88%E6%98%AF%E5%A4%A9%E6%BD%BC)
 * 两分钟快速入门
 * 通用语言
   * [限界上下文全景](https://github.com/TheBund1st/tiantong/wiki/%E9%99%90%E7%95%8C%E4%B8%8A%E4%B8%8B%E6%96%87%E5%85%A8%E6%99%AF)
