@@ -1,31 +1,31 @@
 * [什么是天潼](https://github.com/TheBund1st/tiantong/wiki/%E4%BB%80%E4%B9%88%E6%98%AF%E5%A4%A9%E6%BD%BC)
 * 两分钟快速入门
 * Key Activities & Tasks
-  * Make Online Payment
-    * [Initiate Online Payment Context](https://github.com/TheBund1st/tiantong/wiki/Initiate-Online-Payment-Context)
-    * Accept Online Payment Result
-    * Pull Online Payment Result
-    * Expire Online Payment Context
-    * Retry Online Payment Succeeded
-  * Make Online Refund
-    * Initiate Online Refund Context
-    * Accept Online Refund Result
-    * Retry Online Refund Succeeded
-  * Reconcile Online Payment
-  * Reconcile Online Refund
+  * Make Digital Payment
+    * [Initiate Digital Payment Context](https://github.com/TheBund1st/tiantong/wiki/Initiate-Online-Payment-Context)
+    * Accept Digital Payment Result
+    * Pull Digital Payment Result
+    * Expire Digital Payment Context
+    * Retry Digital Payment Succeeded
+  * Make Digital Refund
+    * Initiate Digital Refund Context
+    * Accept Digital Refund Result
+    * Retry Digital Refund Succeeded
+  * Reconcile Digital Payment
+  * Reconcile Digital Refund
 * Domain Models
   * Transactions
-    * Online Payment Context
-    * Online Refund Context
+    * Digital Payment Context
+    * Digital Refund Context
   * Entity Refs
     * Payable
     * Payee
-    * Online Payment Provider 
+    * Digital Payment Provider 
   * Configurations
-    * Payee to specify Online Payment Provider Account
-    * Online Payment Method to delegate tasks to Online Payment Provider 
+    * Payee to specify Digital Payment Provider Account
+    * Digital Payment Method to delegate tasks to Digital Payment Provider 
 * Dependencies
-  * Online Payment Provider
+  * Digital Payment Provider
 
 * 通用语言
   * [限界上下文全景](https://github.com/TheBund1st/tiantong/wiki/%E9%99%90%E7%95%8C%E4%B8%8A%E4%B8%8B%E6%96%87%E5%85%A8%E6%99%AF)
