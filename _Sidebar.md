@@ -24,6 +24,8 @@
   * Configurations
     * Payee to specify Online Payment Provider Account
     * Online Payment Method to delegate tasks to Online Payment Provider 
+* Dependencies
+  * Online Payment Provider
 
 * 通用语言
   * [限界上下文全景](https://github.com/TheBund1st/tiantong/wiki/%E9%99%90%E7%95%8C%E4%B8%8A%E4%B8%8B%E6%96%87%E5%85%A8%E6%99%AF)
