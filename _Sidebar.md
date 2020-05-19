@@ -1,6 +1,6 @@
 * [什么是天潼](https://github.com/TheBund1st/tiantong/wiki/%E4%BB%80%E4%B9%88%E6%98%AF%E5%A4%A9%E6%BD%BC)
 * 两分钟快速入门
-* Key Activities
+* Key Activities & Tasks
   * Make Online Payment
     * [Initiate Online Payment Context](https://github.com/TheBund1st/tiantong/wiki/Initiate-Online-Payment-Context)
     * Accept Online Payment Result
