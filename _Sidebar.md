@@ -1,5 +1,18 @@
 * [什么是天潼](https://github.com/TheBund1st/tiantong/wiki/%E4%BB%80%E4%B9%88%E6%98%AF%E5%A4%A9%E6%BD%BC)
 * 两分钟快速入门
+* Key Activities
+  * Make Online Payment
+    * [Initiate Online Payment Context](https://github.com/TheBund1st/tiantong/wiki/Initiate-Online-Payment-Context)
+    * Accept Online Payment Result
+    * Pull Online Payment Result
+    * Expire Online Payment Context
+    * Retry Online Payment Succeeded
+  * Make Online Refund
+    * Initiate Online Refund Context
+    * Accept Online Refund Result
+    * Retry Online Refund Succeeded
+  * Reconcile Online Payment
+  * Reconcile Online Refund
 * 通用语言
   * [限界上下文全景](https://github.com/TheBund1st/tiantong/wiki/%E9%99%90%E7%95%8C%E4%B8%8A%E4%B8%8B%E6%96%87%E5%85%A8%E6%99%AF)
   * [订单](https://github.com/TheBund1st/tiantong/wiki/%E9%80%9A%E7%94%A8%E8%AF%AD%E8%A8%80:-%E8%AE%A2%E5%8D%95)
