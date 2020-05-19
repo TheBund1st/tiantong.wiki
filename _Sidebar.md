@@ -17,7 +17,7 @@
   * Transactions
     * Online Payment Context
     * Online Refund Context
-  * Entities
+  * Entity Refs
     * Payable
     * Payee
     * Online Payment Provider 
